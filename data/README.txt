@@ -1,0 +1,7 @@
+- Retention is the weak spot: only 3.00% of 93,358 customers ordered more than once (Q11).
+- The top 10% of customers generate 41.10% of revenue; the bottom 50% generate only 16.69% (Q12).
+- "Big new spenders" and "At risk (high value)" customers hold 58.14% of revenue from 30.32% of customers (Q15).
+- SP, RJ and MG generate 63.38% of revenue; SP has the most orders but a lower average order value (Q10).
+- Monthly orders grew about 5x in the first half of 2017 (750 to 3,872) while average order value fell from R$149 to R$124 (Q3).
+- Late delivery hurts reviews: on-time orders average 4.29 stars, but orders 4-7 days late average 2.11 and 8+ days late 1.70 (Q18).
+- The top 16 product categories generate 78% of revenue (Q7), and 50.55% of repeat customers return within 30 days (Q14).
